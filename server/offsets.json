@@ -1,46 +1,20 @@
 {
   "allowed": true,
   "config": {
-    "revision": 124,
-    "updated_at": "2026-12-21T09:00:47+08:00",
+    "revision": 125,
+    "updated_at": "2026-12-22T15:05:00+08:00",
     "classes": {
-      "UGC2ObjectInteract": [
-        "UGC2ObjectInteractUI"
-      ],
-      "CameraFollow": [
-        "CameraFollow",
-        "<CMMKLNKLJJO>k__BackingField"
-      ],
-      "UGCTerrain": [
-        "CDIHELHHOFP",
-        "HADNJEDAEMI"
-      ],
-      "LocalPlayer_Position": [
-        "OOCKBIHLBJC"
-      ],
-      "MiniMapSystem": [
-        "NCMLJACPGMM"
-      ],
-      "WorldObject_Position": [
-        "IHGANEHIFOK"
-      ],
-      "MonsterEntity": [
-        "IMCCLLJNGIC"
-      ],
-      "CoffinEnum": [
-        "IFOHEMCLJJO"
-      ],
-      "Beautify_DefaultClothList": [
-        "DataConfig.RoleConfig",
-        "DefaultClothList"
-      ],
-      "Beautify_RoleId": [
-        "DataConfig.RoleConfig",
-        "Id"
-      ],
-      "MiniMapObject": [
-        "CICNDHIKKDF"
-      ]
+      "UGC2ObjectInteract": ["UGC2ObjectInteractUI"],
+      "CameraFollow": ["CameraFollow", "<CMMKLNKLJJO>k__BackingField"],
+      "UGCTerrain": ["PHHLLCOFJBG", "HADNJEDAEMI"],
+      "LocalPlayer_Position": ["OOCKBIHLBJC"],
+      "MiniMapSystem": ["OGHOMFKNNBG"],
+      "WorldObject_Position": ["IHGANEHIFOK"],
+      "MonsterEntity": ["IMCCLLJNGIC"],
+      "CoffinEnum": ["IFOHEMCLJJO"],
+      "Beautify_DefaultClothList": ["DataConfig.RoleConfig", "DefaultClothList"],
+      "Beautify_RoleId": ["DataConfig.RoleConfig", "Id"],
+      "MiniMapObject": ["CDBIHLMAHOO"]
     },
     "methods": {
       "Beautify_GetAll": {
@@ -49,8 +23,8 @@
         "argc": 0
       },
       "RevealAndUnlockForGuide": {
-        "class": "NCMLJACPGMM",
-        "name": "MOOBHECJACM",
+        "class": "OGHOMFKNNBG",
+        "name": "AMGNDMELFHG",
         "argc": 2
       }
     },
